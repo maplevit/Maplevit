@@ -310,6 +310,7 @@
       }
       .form-error { color: var(--accent); font-weight: 700; margin-top: 10px; display: none; }
       .form-note { color: var(--muted); font-size: .86rem; margin-top: 12px; }
+      .note-hi { color: #ffb03a !important; font-weight: 700; }
 
       footer.site { border-top: 1px solid var(--line); padding: 22px 0 34px; color: var(--muted); font-size: .9rem; }
       footer.site .cols { display: flex; gap: 24px; flex-wrap: wrap; }
@@ -416,6 +417,7 @@
       .brand-word { font-size: 1.12rem; font-weight: 800; color: var(--muted); letter-spacing: .01em; white-space: nowrap; }
       .price-old { color: var(--muted); font-size: 1rem; position: relative; white-space: nowrap; } .price-old::after { content: ""; position: absolute; left: -2px; right: -2px; top: 52%; height: 2px; background: #cf2227; border-radius: 2px; transform: rotate(-8deg); }
       .price-now { color: var(--accent); font-weight: 800; font-size: 1.05rem; }
+      .price-cad { color: var(--muted); font-size: .8rem; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
       .sale-badge {
         background: var(--accent); color: #fff; border-radius: 999px; padding: 2px 10px;
         font-size: .78rem; font-weight: 800; margin-inline-start: auto; white-space: nowrap;
@@ -521,7 +523,7 @@
       <section class="order-section" id="order">
         <div class="order-card">
           <h2 data-i18n="orderTitle">ثبت سفارش</h2>
-          <p class="sub" data-i18n="orderSub">سفارش شما با ایمیل به ما می‌رسد و برای تأیید قیمت (تومان) و هماهنگی ارسال، با شما تماس می‌گیریم.</p>
+          <p class="sub note-hi" data-i18n="orderSub">سفارش شما با ایمیل به ما می‌رسد و برای تأیید قیمت (دلار کانادا) و معادل تومانی و هماهنگی ارسال، با شما تماس می‌گیریم.</p>
           <div class="cart-items" id="cart-items"></div>
           <form class="order-form" id="order-form" novalidate>
             <div class="field">
@@ -572,7 +574,7 @@
             </button>
           </div>
           <p class="form-error" id="form-error"></p>
-          <p class="form-note" data-i18n="formNote">قیمت‌ها به تومان به‌زودی روی سایت درج می‌شود؛ تا آن زمان قیمت هر سفارش هنگام تماس تأیید می‌شود. ایمیل سفارش‌ها: info@maplevit.com</p>
+          <p class="form-note note-hi" data-i18n="formNote">قیمت‌ها به دلار کانادا درج شده‌اند؛ معادل تومانی هر سفارش هنگام تماس اعلام می‌شود. ایمیل سفارش‌ها: info@maplevit.com</p>
         </div>
       </section>
     </main>
@@ -610,7 +612,7 @@
           empty: "محصولی با این جستجو پیدا نشد.",
           sizeWord: "بسته‌بندی:",
           price: "قیمت:",
-          toman: "تومان",
+          toman: "دلار کانادا",
           add: "افزودن به سبد",
           added: "✓ اضافه شد",
           detailsBtn: "ترکیبات و مقدار، تأییدیه‌ها و منبع محصول",
@@ -626,13 +628,13 @@
           formulaCert: "Health Canada — شیرخشک نوزاد در کانادا تحت مقررات سخت‌گیرانه مواد غذایی و دارویی Health Canada تولید و عرضه می‌شود (شیرخشک‌ها به‌جای NPN، تحت مقررات غذایی کانادا ثبت می‌شوند).",
           informedChoice: "Informed Choice (آمریکا) — آزمایش منظم برای مواد ممنوعه ورزشی (تأییدیه روی برچسب محصول)",
           orderTitle: "ثبت سفارش",
-          orderSub: "سفارش شما با ایمیل به ما می‌رسد و برای تأیید قیمت (تومان) و هماهنگی ارسال، با شما تماس می‌گیریم.",
+          orderSub: "سفارش شما با ایمیل به ما می‌رسد و برای تأیید قیمت (دلار کانادا) و معادل تومانی و هماهنگی ارسال، با شما تماس می‌گیریم.",
           cartEmpty: "سبد سفارش خالی است — از لیست بالا محصول اضافه کنید.",
           fName: "نام و نام خانوادگی", fPhone: "شماره تماس (موبایل / واتس‌اپ)",
           fCountry: "کشور مقصد", cIran: "ایران", cCanada: "کانادا", cOther: "کشور دیگر",
           fCity: "شهر", fStreet: "خیابان / بلوار", fAlley: "کوچه", fPlaque: "پلاک", fNote: "توضیحات (اختیاری)",
           submit: "ارسال سفارش با ایمیل", copyOrder: "کپی متن سفارش",
-          formNote: "قیمت‌ها به تومان به‌زودی روی سایت درج می‌شود؛ تا آن زمان قیمت هر سفارش هنگام تماس تأیید می‌شود. ایمیل سفارش‌ها: info@maplevit.com",
+          formNote: "قیمت‌ها به دلار کانادا درج شده‌اند؛ معادل تومانی هر سفارش هنگام تماس اعلام می‌شود. ایمیل سفارش‌ها: info@maplevit.com",
           footAbout: "فروش مکمل و ویتامین ۱۰۰٪ اصل و پلمب، با ارسال به ایران و داخل کانادا.",
           footContact: "تماس", footAuth: "اصالت کالا",
           footAuthText: "برای هر محصول، توضیحات، تأییدیه‌های بهداشتی و لینک منبع رسمی در بخش «جزئیات و اصالت» همان محصول آمده است.",
@@ -665,7 +667,7 @@
           empty: "No products match your search.",
           sizeWord: "Pack size:",
           price: "Price:",
-          toman: "Toman",
+          toman: "CAD",
           add: "Add to cart",
           added: "✓ Added",
           detailsBtn: "Ingredients & amounts, certifications & source",
@@ -681,13 +683,13 @@
           formulaCert: "Health Canada — infant formula sold in Canada is made and sold under Health Canada's strict Food and Drug Regulations (formulas are regulated as food rather than by NPN).",
           informedChoice: "Informed Choice (USA) — regularly tested for banned substances (mark printed on the product label)",
           orderTitle: "Place your order",
-          orderSub: "Your order reaches us by email; we will contact you to confirm the price (in Toman) and arrange delivery.",
+          orderSub: "Your order reaches us by email; we will contact you to confirm the price (in CAD) and its Toman equivalent and arrange delivery.",
           cartEmpty: "Your order cart is empty — add products from the list above.",
           fName: "Full name", fPhone: "Phone (mobile / WhatsApp)",
           fCountry: "Destination country", cIran: "Iran", cCanada: "Canada", cOther: "Another country",
           fCity: "City", fStreet: "Street / Boulevard", fAlley: "Alley / Lane", fPlaque: "House No.", fNote: "Notes (optional)",
           submit: "Send order by email", copyOrder: "Copy order text",
-          formNote: "Toman prices will be listed on the site soon; until then each order's price is confirmed when we call you. Orders email: info@maplevit.com",
+          formNote: "Prices are listed in Canadian dollars; the Toman equivalent of each order is confirmed when we call you. Orders email: info@maplevit.com",
           footAbout: "100% genuine, sealed supplements & vitamins shipped to Iran and within Canada.",
           footContact: "Contact", footAuth: "Authenticity",
           footAuthText: "Every product carries its description, health certifications and an official source link in its “Details & authenticity” section.",
@@ -1287,9 +1289,10 @@
         var price = priceOf(p);
         if (price) {
           var off = (p.oldPrice && p.oldPrice > price) ? Math.round((1 - price / p.oldPrice) * 100) : 0;
+          var cadNow = Math.round(price / RATE);
           var h = '<div class="price-row"><span class="price-label">' + esc(t("price")) + '</span>';
-          if (off) h += '<span class="price-old">' + fmtPrice(p.oldPrice) + '</span>';
-          h += '<span class="price-now">' + fmtPrice(price) + ' ' + esc(t("toman")) + '</span>';
+          if (off) h += '<span class="price-old">' + (lang === "fa" ? fmtPrice(Math.round(p.oldPrice / RATE)) + ' ' + esc(t("toman")) + ' <span dir="ltr">(' + Math.round(p.oldPrice / RATE) + ' CAD)</span>' : Math.round(p.oldPrice / RATE) + ' CAD') + '</span>';
+          h += '<span class="price-now">' + (lang === "fa" ? fmtPrice(cadNow) + ' ' + esc(t("toman")) + ' <span dir="ltr">(' + cadNow + ' CAD)</span>' : cadNow + ' CAD') + '</span>';
           if (off) h += '<span class="sale-badge">' + (lang === "fa" ? "٪" + faDigits(off) : off + "%") + ' ' + esc(t("offWord")) + '</span>';
           return h + '</div>';
         }
